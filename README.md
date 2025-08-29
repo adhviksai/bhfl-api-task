@@ -12,7 +12,6 @@ The API is hosted on Vercel and is available at the following URL:
 
 -   **Method:** `POST`
 -   **Route:** `/bfhl`
--   **Success Status Code:** `200`
 
 ---
 
